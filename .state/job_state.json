@@ -2,13 +2,13 @@
   "jobs": {
     "025b1cb6decc0865480fa00e": {
       "company": "Acme Services Private Limited",
-      "first_seen_at": "2026-12-09T20:44:51.694249+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159128+00:00",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5986633954?utm_medium=api&utm_source=7017379e"
     },
     "02e6e74a11b51db1747128b1": {
       "company": "Trigent Software Private Limited",
-      "first_seen_at": "2026-12-09T20:44:51.694217+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159062+00:00",
       "title": "Software Engineering - Custom Software Engineer",
       "url": "https://www.adzuna.in/details/5993596811?utm_medium=api&utm_source=7017379e"
     },
@@ -18,9 +18,15 @@
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/5938283500?utm_medium=api&utm_source=7017379e"
     },
+    "0aa7e89da22b3afeb5248c38": {
+      "company": "Trigent Software Private Limited",
+      "first_seen_at": "2026-12-10T14:22:23.159109+00:00",
+      "title": "Software Engineering - Custom Software Engineer",
+      "url": "https://www.adzuna.in/details/5996418351?utm_medium=api&utm_source=7017379e"
+    },
     "0ed674ab65af1d17b5c44a9d": {
       "company": "Potentiam",
-      "first_seen_at": "2026-12-09T20:44:51.694272+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159154+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/5916889704?utm_medium=api&utm_source=7017379e"
     },
@@ -38,19 +44,19 @@
     },
     "165a0a35dcdccd51ed642fa8": {
       "company": "Turing",
-      "first_seen_at": "2026-12-09T20:44:51.694280+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159170+00:00",
       "title": "Machine Learning Scientist",
       "url": "https://www.adzuna.in/details/1864247245?utm_medium=api&utm_source=7017379e"
     },
     "16bbfe0749f1dbc6713d177d": {
       "company": "BigRio",
-      "first_seen_at": "2026-12-09T20:44:51.694294+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159198+00:00",
       "title": "QA Engineer",
       "url": "https://www.adzuna.in/details/5314053875?utm_medium=api&utm_source=7017379e"
     },
     "1e6bb681ec5e354cf6cb17c9": {
       "company": "Trigent Software Private Limited",
-      "first_seen_at": "2026-12-09T20:44:51.694239+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159103+00:00",
       "title": "Software Engineering - Custom Software Engineer",
       "url": "https://www.adzuna.in/details/5985074853?utm_medium=api&utm_source=7017379e"
     },
@@ -92,7 +98,7 @@
     },
     "2b4f67aa06a4e24e795f71a7": {
       "company": "Buddy4Study",
-      "first_seen_at": "2026-12-09T20:44:51.694299+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159209+00:00",
       "title": "Business Developer",
       "url": "https://www.adzuna.in/details/1155089361?utm_medium=api&utm_source=7017379e"
     },
@@ -164,7 +170,7 @@
     },
     "4612a766add6256e5d92f98d": {
       "company": "InFoCusp",
-      "first_seen_at": "2026-12-09T20:44:51.694279+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159167+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/3332673255?utm_medium=api&utm_source=7017379e"
     },
@@ -182,7 +188,7 @@
     },
     "50500928aa7575610c1192d5": {
       "company": "Multi Recruit",
-      "first_seen_at": "2026-12-09T20:44:51.694295+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159202+00:00",
       "title": "QA Engineer",
       "url": "https://www.adzuna.in/details/2398472072?utm_medium=api&utm_source=7017379e"
     },
@@ -194,7 +200,7 @@
     },
     "5b371169caf41abd6e328fb7": {
       "company": "SmartJoules",
-      "first_seen_at": "2026-12-09T20:44:51.694282+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159174+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/1844548865?utm_medium=api&utm_source=7017379e"
     },
@@ -230,7 +236,7 @@
     },
     "6a0ce521ebb437d83f54ec64": {
       "company": "Qrata",
-      "first_seen_at": "2026-12-09T20:44:51.694297+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159205+00:00",
       "title": "QA Engineer",
       "url": "https://www.adzuna.in/details/4514376284?utm_medium=api&utm_source=7017379e"
     },
@@ -254,7 +260,7 @@
     },
     "75ea882434d0e5d6d2be792c": {
       "company": "staff hire solutions",
-      "first_seen_at": "2026-12-09T20:44:51.694257+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159144+00:00",
       "title": "machine learning",
       "url": "https://www.adzuna.in/details/3793256965?utm_medium=api&utm_source=7017379e"
     },
@@ -272,7 +278,7 @@
     },
     "7c2489a66f089c180db43629": {
       "company": "Virtue Software Technologies Pvt Ltd",
-      "first_seen_at": "2026-12-09T20:44:51.694289+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159188+00:00",
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/5656044161?utm_medium=api&utm_source=7017379e"
     },
@@ -314,7 +320,7 @@
     },
     "96e9790fd72c72adf8bb2329": {
       "company": "Carsome",
-      "first_seen_at": "2026-12-09T20:44:51.694285+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159177+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/3038221909?utm_medium=api&utm_source=7017379e"
     },
@@ -332,19 +338,19 @@
     },
     "a296cc0b0a2cf2764f45230c": {
       "company": "Qrata",
-      "first_seen_at": "2026-12-09T20:44:51.694258+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159147+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/4514376236?utm_medium=api&utm_source=7017379e"
     },
     "a3179ec0364409e33faa3cc3": {
       "company": "Dukaan",
-      "first_seen_at": "2026-12-09T20:44:51.694290+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159192+00:00",
       "title": "QA Engineer",
       "url": "https://www.adzuna.in/details/5451110720?utm_medium=api&utm_source=7017379e"
     },
     "a40e20a25f21bfca3489da19": {
       "company": "Trigent Software Private Limited",
-      "first_seen_at": "2026-12-09T20:44:51.694242+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159112+00:00",
       "title": "Software Engineer",
       "url": "https://www.adzuna.in/details/5988436828?utm_medium=api&utm_source=7017379e"
     },
@@ -356,19 +362,19 @@
     },
     "a763702ac2d4204d02447f15": {
       "company": "Qrata",
-      "first_seen_at": "2026-12-09T20:44:51.694251+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159132+00:00",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/4514376622?utm_medium=api&utm_source=7017379e"
     },
     "a862733159dccefeebe13164": {
       "company": "Phenom People",
-      "first_seen_at": "2026-12-09T20:44:51.694284+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159181+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/5916908986?utm_medium=api&utm_source=7017379e"
     },
     "a9875cf2ff02d928deea6e77": {
       "company": "Vector Labs Tech",
-      "first_seen_at": "2026-12-09T20:44:51.694275+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159161+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/5918845469?utm_medium=api&utm_source=7017379e"
     },
@@ -380,7 +386,7 @@
     },
     "b221f04477c0b4bc6ad1803a": {
       "company": "Edu Angels India Private Limited",
-      "first_seen_at": "2026-12-09T20:44:51.694273+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159157+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/4596884479?utm_medium=api&utm_source=7017379e"
     },
@@ -416,31 +422,31 @@
     },
     "be0022d496b8b9d72e943abe": {
       "company": "Multi Recruit",
-      "first_seen_at": "2026-12-09T20:44:51.694255+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159140+00:00",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/2853927974?utm_medium=api&utm_source=7017379e"
     },
     "be04fd17ae86c2ce67bdb18b": {
       "company": "DeepAffects",
-      "first_seen_at": "2026-12-09T20:44:51.694277+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159164+00:00",
       "title": "Machine Learning Engineer",
       "url": "https://www.adzuna.in/details/1398819281?utm_medium=api&utm_source=7017379e"
     },
     "d1aaa2f7ab8598b2f6f5eabc": {
       "company": "Qrata",
-      "first_seen_at": "2026-12-09T20:44:51.694253+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159136+00:00",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/4514376189?utm_medium=api&utm_source=7017379e"
     },
     "d6f290cc6098d39782d905df": {
       "company": "Chariot Tech",
-      "first_seen_at": "2026-12-09T20:44:51.694270+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159151+00:00",
       "title": "Machine learning Developer",
       "url": "https://www.adzuna.in/details/1171507907?utm_medium=api&utm_source=7017379e"
     },
     "d961d918cfa5079e8db1e453": {
       "company": "anzy global",
-      "first_seen_at": "2026-12-09T20:44:51.694287+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159185+00:00",
       "title": "DevOps",
       "url": "https://www.adzuna.in/details/5923224721?utm_medium=api&utm_source=7017379e"
     },
@@ -488,7 +494,7 @@
     },
     "ec29db025d710c234da73934": {
       "company": "Trigent Software Private Limited",
-      "first_seen_at": "2026-12-09T20:44:51.694246+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159120+00:00",
       "title": "Custom Software Engineer - Custom Software Engineer",
       "url": "https://www.adzuna.in/details/5994907441?utm_medium=api&utm_source=7017379e"
     },
@@ -500,7 +506,7 @@
     },
     "f1688c7c3de27be0184c0dff": {
       "company": "Dori AI",
-      "first_seen_at": "2026-12-09T20:44:51.694247+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159125+00:00",
       "title": "Software Engineer",
       "url": "https://www.adzuna.in/details/3104612699?utm_medium=api&utm_source=7017379e"
     },
@@ -518,13 +524,13 @@
     },
     "fc905433da819a766081ef85": {
       "company": "Swissclear",
-      "first_seen_at": "2026-12-09T20:44:51.694292+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159195+00:00",
       "title": "QA Engineer",
       "url": "https://www.adzuna.in/details/5101826800?utm_medium=api&utm_source=7017379e"
     },
     "fea17861111024af02f1a828": {
       "company": "Fliplearn Education",
-      "first_seen_at": "2026-12-09T20:44:51.694244+00:00",
+      "first_seen_at": "2026-12-10T14:22:23.159117+00:00",
       "title": "Software Engineer/Sr Software Engineer",
       "url": "https://www.adzuna.in/details/3332673312?utm_medium=api&utm_source=7017379e"
     },
